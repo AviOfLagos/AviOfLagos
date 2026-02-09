@@ -1,10 +1,10 @@
 # 👋 Hey, I’m Avi  
 
-So I asked ChatGPT to help me write something that explains who I am and what I do.  
-We’ve had a lot of conversations about my work, projects, and the kind of things I’m into — and this is what it came up with.  
+So I asked ChatGPT to help me write about me, based on data it had.  
+We’ve had a lot of conversations about my work, projects, and some of my crazy ideas.
+Hope it helps you get a sense of what I do and what I care about 👇  
 
-I think it’s a fair description. Hope it helps you get a sense of what I do and what I care about 👇  
-
+Here is what it came up with:
 ---
 
 ## 🧑‍💻 A bit about me  
